@@ -1,4 +1,5 @@
-export const BASE_URL = 'https://admin.globexhup.com/api/v1';
+export const BASE_URL =
+  import.meta.env.VITE_API_URL || 'https://ppreparation.com/admin/public/api/v1';
 
 export const ENDPOINTS = {
   HOME: '/home',
