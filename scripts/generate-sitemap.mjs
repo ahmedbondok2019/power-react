@@ -25,7 +25,6 @@ const staticPages = [
   { url: '/careers', changefreq: 'weekly', priority: '0.8' },
   { url: '/join-as-vendor', changefreq: 'monthly', priority: '0.8' },
   { url: '/contact', changefreq: 'monthly', priority: '0.8' },
-  { url: '/sitemap', changefreq: 'monthly', priority: '0.6' },
 ];
 
 async function fetchDynamicBlogRoutes() {

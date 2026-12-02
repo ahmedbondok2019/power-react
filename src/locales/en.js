@@ -198,7 +198,7 @@ const en = {
     formBadge: "Vendor & Subcontractor Registration",
     formTitle: "Vendor Registration & Qualification Form",
     formSubtitle: "Please fill out all required fields accurately and attach your Commercial Registration and Company Profile to expedite the qualification process.",
-    
+
     // Company Details
     companyDetails: "Company Details",
     companyName: "Company Name",
@@ -215,7 +215,7 @@ const en = {
     years2: "2 Years",
     yearsCount: "Years",
     yearCount: "Years",
-    
+
     // Contact Details
     contactDetails: "Contact Details",
     firstName: "Contact First Name",
@@ -230,7 +230,7 @@ const en = {
     website: "Website",
     mobile2: "Secondary Mobile (Optional)",
     linkedin: "LinkedIn Company Profile",
-    
+
     // Service Details
     serviceDetails: "Service Details & Attachments",
     companyProfile: "Company Profile",
@@ -246,12 +246,12 @@ const en = {
     noServices: "No services selected yet. Choose from the list above.",
     furtherDetails: "Further Details & Project Track Record",
     furtherDetailsPlaceholder: "Please mention any additional details about your experience, exclusive agencies, production capacity, or major past projects...",
-    
+
     // Submit Area
     disclaimer: "By submitting this application, you confirm that all entered information and uploaded files are accurate.",
     submitBtn: "Submit Qualification Request",
     submittingBtn: "Submitting Application...",
-    
+
     // Success Screen
     successTitle: "Vendor Qualification Request Received!",
     successMsg: "Thank you for your interest in partnering with us. Our Procurement and Contracts team will review your application and documents and contact you shortly.",
@@ -259,7 +259,7 @@ const en = {
     statusLabel: "Application Status:",
     statusUnderReview: "Under Technical Review",
     submitAnother: "Submit Another Application",
-    
+
     // Side Cards
     benefitsTitle: "Benefits of Joining Our Vendor Network",
     benefitsList: [
