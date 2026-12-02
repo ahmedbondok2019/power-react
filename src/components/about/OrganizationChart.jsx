@@ -204,8 +204,8 @@ const OrganizationChart = ({ data }) => {
               type="button"
               onClick={() => setViewMode('cards')}
               className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${viewMode === 'cards'
-                  ? 'bg-black text-[#FFB800] shadow-sm'
-                  : 'text-gray-700 hover:text-black'
+                ? 'bg-black text-[#FFB800] shadow-sm'
+                : 'text-gray-700 hover:text-black'
                 }`}
             >
               <LayoutGrid className="w-3.5 h-3.5" />
@@ -215,8 +215,8 @@ const OrganizationChart = ({ data }) => {
               type="button"
               onClick={() => setViewMode('diagram')}
               className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${viewMode === 'diagram'
-                  ? 'bg-black text-[#FFB800] shadow-sm'
-                  : 'text-gray-700 hover:text-black'
+                ? 'bg-black text-[#FFB800] shadow-sm'
+                : 'text-gray-700 hover:text-black'
                 }`}
             >
               <Network className="w-3.5 h-3.5" />
@@ -295,8 +295,8 @@ const OrganizationChart = ({ data }) => {
                 type="button"
                 onClick={() => setSelectedBranch('all')}
                 className={`px-3.5 py-2 rounded-xl text-xs font-bold transition-all whitespace-nowrap shrink-0 ${selectedBranch === 'all'
-                    ? 'bg-black text-[#FFB800] shadow-sm'
-                    : 'bg-white text-gray-600 border border-gray-200 hover:bg-gray-50'
+                  ? 'bg-black text-[#FFB800] shadow-sm'
+                  : 'bg-white text-gray-600 border border-gray-200 hover:bg-gray-50'
                   }`}
               >
                 {lang === 'en' ? `All Departments (${branches.length})` : `جميع الإدارات (${branches.length})`}
@@ -310,8 +310,8 @@ const OrganizationChart = ({ data }) => {
                     type="button"
                     onClick={() => setSelectedBranch(branchKey)}
                     className={`px-3.5 py-2 rounded-xl text-xs font-bold transition-all whitespace-nowrap shrink-0 ${isSelected
-                        ? 'bg-black text-[#FFB800] shadow-sm'
-                        : 'bg-white text-gray-600 border border-gray-200 hover:bg-gray-50'
+                      ? 'bg-black text-[#FFB800] shadow-sm'
+                      : 'bg-white text-gray-600 border border-gray-200 hover:bg-gray-50'
                       }`}
                   >
                     {getLocalized(b.header.title, lang)}
@@ -448,11 +448,6 @@ const OrganizationChart = ({ data }) => {
           </div>
         )}
 
-        {/* ============================================================
-            VIEW 2: FULL TREE DIAGRAM (ENHANCED TOUCH-ASSISTED)
-            - Smooth scroll with left/right buttons & swipe hint
-            - Crisp, centered, balanced alignment in RTL & LTR
-           ============================================================ */}
         {viewMode === 'diagram' && (
           <div className="w-full flex flex-col relative animate-fadeIn">
 
